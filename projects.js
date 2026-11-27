@@ -33,4 +33,19 @@ window.PROJECTS = [
     tags: ["C", "Firmware", "Elektron"],
     links: [],
   },
+  {
+    name: "MaterialLab",
+    tagline: "Texture and material editing tools inside the Unity Editor",
+    description:
+      "Edit texture assets in place with levels, curves, invert and a live " +
+      "histogram, pack metallic and smoothness maps into one Unity-style map, " +
+      "tune packed maps live on the mesh, and build a material from a set of " +
+      "textures in one click, with PBR roles inferred from the filenames.",
+    image: "images/materiallab.png",
+    imageAlt: "MaterialLab's Material tab showing texture roles inferred from filenames",
+    repo: "zambari/MaterialLab",
+    releases: true,
+    tags: ["C#", "Unity", "Editor tool"],
+    links: [],
+  },
 ];
